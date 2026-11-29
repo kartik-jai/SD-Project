@@ -14,7 +14,7 @@ import urllib.request
 from datetime import datetime
 from functools import wraps
 
-from flask import Flask, g, jsonify, request
+from flask import Flask, g, jsonify, request, send_from_directory
 from itsdangerous import BadSignature, SignatureExpired, URLSafeTimedSerializer
 
 import advisor
@@ -986,6 +986,24 @@ def refresh_prices():
     if not ok:
         return err(msg, 400)
     return jsonify({"ok": True, "message": msg})
+
+
+FRONTEND_DIST = os.path.abspath(os.path.join(HERE, "..", "frontend", "dist"))
+
+
+@app.get("/", defaults={"path": ""})
+@app.get("/<path:path>")
+def serve_frontend(path):
+    if path.startswith("api/"):
+        return err("API endpoint not found.", 404)
+    if os.path.isdir(FRONTEND_DIST):
+        target = os.path.join(FRONTEND_DIST, path)
+        if path and os.path.isfile(target):
+            return send_from_directory(FRONTEND_DIST, path)
+        index_file = os.path.join(FRONTEND_DIST, "index.html")
+        if os.path.isfile(index_file):
+            return send_from_directory(FRONTEND_DIST, "index.html")
+    return jsonify({"status": "ok", "service": "AgriConnect API"}), 200
 
 
 if __name__ == "__main__":
