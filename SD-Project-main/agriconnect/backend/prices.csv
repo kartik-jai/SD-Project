@@ -1,0 +1,300 @@
+State,District,Market,Commodity,Variety,Grade,Arrival_Date,Min_Price,Max_Price,Modal_Price
+Punjab,Bhatinda,Bhagta Bhai Ka APMC,Onion,Other,Medium,28/11/2026,3800,3800,3800
+Punjab,Bhatinda,Bhagta Bhai Ka APMC,Potato,Other,Medium,28/11/2026,700,700,700
+Punjab,Gurdaspur,Quadian APMC,Ginger(Green),Other,Grade A,28/11/2026,7800,8000,7900
+Punjab,Gurdaspur,Quadian APMC,Cabbage,Other,Grade A,28/11/2026,900,1100,1000
+Punjab,Ludhiana,Khanna APMC,Pumpkin,Other,Grade A,28/11/2026,1200,1200,1200
+Punjab,Ludhiana,Khanna APMC,Lemon,Other,Grade A,28/11/2026,5000,5000,5000
+Punjab,Ludhiana,Khanna APMC,Green Chilli,Green Chilly,Grade A,28/11/2026,2000,2000,2000
+Punjab,Ludhiana,Khanna APMC,Guava,Guava,Grade A,28/11/2026,3000,3000,3000
+Punjab,Patiala,Ghanaur APMC,Onion,Other,FAQ,28/11/2026,3500,4500,4000
+Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,Apple,Apple,Medium,28/11/2026,6000,6000,6000
+Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,Garlic,Other,Local,28/11/2026,9000,9000,9000
+Punjab,Sangrur,Lehra Gaga APMC,Kinnow,Other,Grade A,28/11/2026,3500,3500,3500
+Punjab,Sangrur,Lehra Gaga APMC,Pineapple,Other,Grade A,28/11/2026,3800,3800,3800
+Punjab,Sangrur,Lehra Gaga APMC,Capsicum,Other,Grade A,28/11/2026,4600,4600,4600
+Punjab,Gurdaspur,Gurdaspur APMC,Methi(Leaves),Other,Grade A,28/11/2026,2000,2000,2000
+Punjab,Gurdaspur,Gurdaspur APMC,Tomato,Other,Grade A,28/11/2026,2000,2000,2000
+Punjab,Gurdaspur,Gurdaspur APMC,Coriander(Leaves),Other,Grade A,28/11/2026,3000,3000,3000
+Punjab,Gurdaspur,Gurdaspur APMC,Mousambi(Sweet Lime),Other,Grade B,28/11/2026,3800,3800,3800
+Punjab,Gurdaspur,Gurdaspur APMC,Brinjal,Other,Grade A,28/11/2026,1200,1200,1200
+Punjab,Sangrur,Moonak APMC,Paddy(Basmati),Basmati 1509,Local,28/11/2026,3500,5300,4400
+Punjab,Ferozpur,Zira APMC,Carrot,Other,Local,28/11/2026,1200,1200,1200
+Punjab,Ferozpur,Zira APMC,Pea Pod/Pea Cod/हरी मटर,Peas cod,Local,28/11/2026,1900,1900,1900
+Punjab,Ferozpur,Zira APMC,Green Chilli,Other,Local,28/11/2026,3500,3500,3500
+Punjab,Sangrur,Bhawanigarh APMC,Potato,Other,Medium,28/11/2026,500,1000,750
+Punjab,Sangrur,Bhawanigarh APMC,Pineapple,Other,Medium,28/11/2026,5000,5200,5100
+Punjab,Sangrur,Bhawanigarh APMC,Orange,Other,Medium,28/11/2026,5000,5000,5000
+Punjab,Jalandhar,Mehatpur APMC,Bhindi(Ladies Finger),Bhindi,Local,28/11/2026,1800,2000,1900
+Punjab,Mansa,Bareta APMC,Paddy(Basmati),1121,FAQ,28/11/2026,4565,5245,4930
+Punjab,Fatehgarh,Sirhind APMC,Bottle gourd,Other,Local,28/11/2026,1500,2000,1700
+Punjab,Fatehgarh,Sirhind APMC,French Beans(Frasbean),Other,FAQ,28/11/2026,2500,3200,3000
+Punjab,Fatehgarh,Sirhind APMC,Coriander(Leaves),Other,FAQ,28/11/2026,3000,4000,3500
+Punjab,Fatehgarh,Sirhind APMC,Onion,Other,FAQ,28/11/2026,4000,4400,4200
+Punjab,Fatehgarh,Sirhind APMC,Elephant Yam(Suran)/Amorphophallus,Other,FAQ,28/11/2026,3500,4500,4000
+Punjab,Fatehgarh,Sirhind APMC,Guava,Other,Medium,28/11/2026,4000,5000,4500
+Punjab,Fatehgarh,Sirhind APMC,Kinnow,Other,Medium,28/11/2026,2500,3000,2800
+Punjab,Jalandhar,Adampur APMC,Garlic,Garlic,FAQ,28/11/2026,14000,15000,15000
+Punjab,Jalandhar,Adampur APMC,Onion,Onion,FAQ,28/11/2026,3500,4000,4000
+Punjab,Jalandhar,Adampur APMC,Cucumbar(Kheera),Cucumbar,FAQ,28/11/2026,2500,3000,3000
+Punjab,Gurdaspur,Dhariwal APMC,Green Chilli,Green Chilly,Grade A,28/11/2026,1700,1700,1700
+Punjab,Gurdaspur,Dinanagar APMC,Tomato,Tomato,Medium,28/11/2026,2800,3000,2900
+Punjab,Gurdaspur,Dinanagar APMC,Brinjal,Brinjal,Medium,28/11/2026,2000,2500,2200
+Punjab,Gurdaspur,Dinanagar APMC,Cucumbar(Kheera),Other,Medium,28/11/2026,2800,3000,2900
+Punjab,Jalandhar,Goraya APMC,Cucumbar(Kheera),Cucumbar,Local,28/11/2026,3000,3000,3000
+Punjab,Ludhiana,Doraha APMC,Banana,Amruthapani,Local,28/11/2026,2000,2500,2300
+Punjab,Ludhiana,Doraha APMC,Lemon,Lemon,Local,28/11/2026,4000,5000,4500
+Punjab,Ludhiana,Doraha APMC,Cauliflower,Local,Local,28/11/2026,800,1100,1000
+Punjab,Gurdaspur,Kalanaur APMC,Carrot,Carrot,Grade A,28/11/2026,2400,2400,2400
+Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Cabbage,Cabbage,FAQ,28/11/2026,1200,1800,1500
+Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Onion,Onion,FAQ,28/11/2026,3500,4500,4000
+Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Raddish,Raddish,FAQ,28/11/2026,800,1800,1300
+Punjab,Tarntaran,Patti APMC,Onion,Other,Local,28/11/2026,0.01,0.01,0.01
+Punjab,Mohali,Lalru APMC,Methi(Leaves),Other,Local,28/11/2026,4300,4300,4300
+Punjab,Amritsar,Rayya APMC,Bitter gourd,Bitter Gourd,FAQ,28/11/2026,1292,1292,1292
+Punjab,Gurdaspur,F.G.Churian APMC,Carrot,Carrot,Grade A,28/11/2026,1800,1800,1800
+Punjab,Gurdaspur,Quadian APMC,Apple,Other,Grade A,28/11/2026,3600,3800,3700
+Punjab,Ludhiana,Khanna APMC,Carrot,Carrot,Grade A,28/11/2026,1500,1500,1500
+Punjab,Ludhiana,Khanna APMC,Cucumbar(Kheera),Cucumbar,Grade A,28/11/2026,2000,2000,2000
+Punjab,Ludhiana,Khanna APMC,Turnip,Other,Grade A,28/11/2026,2000,2000,2000
+Punjab,Ludhiana,Khanna APMC,Chikoos(Sapota),Other,Grade A,28/11/2026,4000,4000,4000
+Punjab,Patiala,Ghanaur APMC,Potato,Other,FAQ,28/11/2026,800,1000,900
+Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,Green Chilli,Green Chilly,Medium,28/11/2026,3000,3000,3000
+Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,Capsicum,Other,Medium,28/11/2026,2000,2000,2000
+Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,Cauliflower,Cauliflower,Medium,28/11/2026,2000,2000,2000
+Punjab,Sangrur,Lehra Gaga APMC,Guava,Other,Grade A,28/11/2026,6500,6500,6500
+Punjab,Sangrur,Lehra Gaga APMC,Orange,Other,Grade A,28/11/2026,8000,8000,8000
+Punjab,Sangrur,Lehra Gaga APMC,Papaya,Other,Grade A,28/11/2026,4600,4600,4600
+Punjab,Sangrur,Lehra Gaga APMC,Brinjal,Other,Grade A,28/11/2026,2200,2200,2200
+Punjab,Sangrur,Lehra Gaga APMC,Cabbage,Other,Grade A,28/11/2026,2400,2400,2400
+Punjab,Gurdaspur,Gurdaspur APMC,Ginger(Green),Other,Grade A,28/11/2026,5500,5500,5500
+Punjab,Gurdaspur,Gurdaspur APMC,Potato,Other,Grade A,28/11/2026,800,800,800
+Punjab,Gurdaspur,Gurdaspur APMC,Apple,Apple,Grade A,28/11/2026,5500,5500,5500
+Punjab,Gurdaspur,Gurdaspur APMC,Guava,Other,Grade A,28/11/2026,4500,4500,4500
+Punjab,Gurdaspur,Gurdaspur APMC,Cabbage,Other,Grade A,28/11/2026,900,900,900
+Punjab,Gurdaspur,Gurdaspur APMC,Capsicum,Other,Grade A,28/11/2026,3500,3500,3500
+Punjab,Ferozpur,Zira APMC,Apple,Other,Local,28/11/2026,7000,7000,7000
+Punjab,Ferozpur,Zira APMC,Papaya,Other,Local,28/11/2026,3600,3600,3600
+Punjab,Sangrur,Bhawanigarh APMC,Onion,Other,Medium,28/11/2026,3000,3500,3250
+Punjab,Sangrur,Bhawanigarh APMC,Bhindi(Ladies Finger),Other,Local,28/11/2026,2000,3000,2500
+Punjab,Sangrur,Bhawanigarh APMC,Raddish,Other,Local,28/11/2026,2000,2200,2100
+Punjab,Amritsar,Chogawan APMC,Cauliflower,Cauliflower,Grade A,28/11/2026,1350,1350,1350
+Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,Potato,Other,FAQ,28/11/2026,100,600,280
+Punjab,Fatehgarh,Sirhind APMC,Capsicum,Other,FAQ,28/11/2026,3000,4000,3500
+Punjab,Fatehgarh,Sirhind APMC,Ginger(Green),Other,FAQ,28/11/2026,5500,6500,6000
+Punjab,Fatehgarh,Sirhind APMC,Amla(Nelli Kai),Other,Medium,28/11/2026,3000,3000,3000
+Punjab,Jalandhar,Adampur APMC,Bhindi(Ladies Finger),Bhindi,FAQ,28/11/2026,3500,4500,4500
+Punjab,Jalandhar,Adampur APMC,Coriander(Leaves),Coriander,FAQ,28/11/2026,2500,3000,3000
+Punjab,Gurdaspur,Dhariwal APMC,Brinjal,Brinjal,Grade A,28/11/2026,800,800,800
+Punjab,Gurdaspur,Dinanagar APMC,Apple,Apple,Medium,28/11/2026,8000,10000,9000
+Punjab,Gurdaspur,Dinanagar APMC,Onion,Other,Medium,28/11/2026,4000,4500,4300
+Punjab,Gurdaspur,Dinanagar APMC,Cauliflower,Cauliflower,Medium,28/11/2026,1000,1200,1100
+Punjab,Jalandhar,Goraya APMC,Bhindi(Ladies Finger),Other,Local,28/11/2026,4000,4000,4000
+Punjab,Jalandhar,Goraya APMC,Brinjal,Other,Local,28/11/2026,1000,1000,1000
+Punjab,Jalandhar,Goraya APMC,Potato,Other,Local,28/11/2026,800,800,800
+Punjab,Ludhiana,Doraha APMC,Onion,Medium,Local,28/11/2026,3300,4000,3800
+Punjab,Ludhiana,Doraha APMC,Ginger(Green),Green Ginger,Local,28/11/2026,5000,7000,6000
+Punjab,Ludhiana,Doraha APMC,Brinjal,Other,Local,28/11/2026,1000,2000,1500
+Punjab,Ferozpur,Ferozepur Cantt. APMC,Potato,Local,Grade A,28/11/2026,400,600,500
+Punjab,Jalandhar,Bhogpur APMC,Brinjal,Brinjal,Local,28/11/2026,1000,1000,1000
+Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Season Leaves,Other,FAQ,28/11/2026,1000,2000,1500
+Punjab,Tarntaran,Patti APMC,Methi(Leaves),Other,Local,28/11/2026,120,120,120
+Punjab,Tarntaran,Patti APMC,Pea Pod/Pea Cod/हरी मटर,Other,Local,28/11/2026,125.9,125.9,125.9
+Punjab,Tarntaran,Patti APMC,Raddish,Raddish,Local,28/11/2026,1,1,1
+Punjab,Tarntaran,Patti APMC,Turnip,Other,Local,28/11/2026,130,130,130
+Punjab,Tarntaran,Patti APMC,Banana,Other,Grade B,28/11/2026,0.01,0.01,0.01
+Punjab,Mohali,Lalru APMC,Potato,Other,Local,28/11/2026,1550,1550,1550
+Punjab,Amritsar,Rayya APMC,Bhindi(Ladies Finger),Bhindi,FAQ,28/11/2026,615,615,615
+Punjab,Amritsar,Rayya APMC,Brinjal,Brinjal,FAQ,28/11/2026,1720,1720,1720
+Punjab,Amritsar,Rayya APMC,Raddish,Other,FAQ,28/11/2026,1990,1990,1990
+Punjab,Bhatinda,Bhagta Bhai Ka APMC,Green Chilli,Other,Medium,28/11/2026,4100,4100,4100
+Punjab,Gurdaspur,Quadian APMC,Banana,Other,Grade A,28/11/2026,2200,2400,2300
+Punjab,Gurdaspur,Quadian APMC,Green Chilli,Other,Grade A,28/11/2026,4800,5000,4900
+Punjab,Gurdaspur,Quadian APMC,Potato,Other,Grade A,28/11/2026,600,800,700
+Punjab,Gurdaspur,Quadian APMC,Tomato,Other,Grade A,28/11/2026,3800,4000,3900
+Punjab,Ludhiana,Khanna APMC,Banana,Other,Grade A,28/11/2026,1800,1800,1800
+Punjab,Ludhiana,Khanna APMC,Onion,Onion,Grade A,28/11/2026,4000,4000,4000
+Punjab,Ludhiana,Khanna APMC,Potato,Local,Grade A,28/11/2026,400,400,400
+Punjab,Ludhiana,Khanna APMC,Peas Wet,Peas Wet,Grade A,28/11/2026,3500,3500,3500
+Punjab,Ludhiana,Khanna APMC,Cabbage,Other,Grade A,28/11/2026,800,800,800
+Punjab,Ludhiana,Khanna APMC,Raddish,Raddish,Grade A,28/11/2026,2000,2000,2000
+Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,Potato,Local,Medium,28/11/2026,800,800,800
+Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,Banana,Other,Medium,28/11/2026,4000,4000,4000
+Punjab,Sangrur,Lehra Gaga APMC,Banana,Other,Grade A,28/11/2026,3400,3400,3400
+Punjab,Sangrur,Lehra Gaga APMC,Garlic,Garlic,Grade Range-1,28/11/2026,18000,18000,18000
+Punjab,Sangrur,Lehra Gaga APMC,Carrot,Other,Grade A,28/11/2026,2400,2400,2400
+Punjab,Sangrur,Lehra Gaga APMC,Green Chilli,Other,Grade A,28/11/2026,4000,4000,4000
+Punjab,Sangrur,Lehra Gaga APMC,Onion,Other,Grade A,28/11/2026,3800,3800,3800
+Punjab,Gurdaspur,Gurdaspur APMC,Green Chilli,Other,Grade A,28/11/2026,2500,2500,2500
+Punjab,Gurdaspur,Gurdaspur APMC,Onion,Other,Grade A,28/11/2026,3500,3500,3500
+Punjab,Gurdaspur,Gurdaspur APMC,Cauliflower,Other,Grade A,28/11/2026,600,600,600
+Punjab,Gurdaspur,Gurdaspur APMC,Papaya,Other,Grade A,28/11/2026,3500,3500,3500
+Punjab,Ferozpur,Zira APMC,Tomato,Other,Local,28/11/2026,2200,2200,2200
+Punjab,Sangrur,Bhawanigarh APMC,Apple,Apple,Medium,28/11/2026,5000,5000,5000
+Punjab,Sangrur,Bhawanigarh APMC,Banana,Medium,Local,28/11/2026,2000,2000,2000
+Punjab,Sangrur,Bhawanigarh APMC,Water Melon,Other,Medium,28/11/2026,1800,2000,1900
+Punjab,Jalandhar,Mehatpur APMC,Cauliflower,Cauliflower,Local,28/11/2026,800,1000,900
+Punjab,Fatehgarh,Sirhind APMC,Brinjal,Other,FAQ,28/11/2026,1400,2000,1700
+Punjab,Fatehgarh,Sirhind APMC,Green Chilli,Other,Local,28/11/2026,3000,4000,3500
+Punjab,Fatehgarh,Sirhind APMC,Potato,Other,Local,28/11/2026,600,1200,750
+Punjab,Fatehgarh,Sirhind APMC,Pineapple,Other,Medium,28/11/2026,3500,4500,4000
+Punjab,Fatehgarh,Sirhind APMC,Apple,Other,Medium,28/11/2026,5500,6500,6000
+Punjab,Fatehgarh,Sirhind APMC,Banana,Other,Medium,28/11/2026,2500,3500,3000
+Punjab,Jalandhar,Adampur APMC,Tomato,Tomato,FAQ,28/11/2026,2000,2250,2250
+Punjab,Jalandhar,Adampur APMC,Green Chilli,Green Chilly,FAQ,28/11/2026,2000,2500,2500
+Punjab,Jalandhar,Adampur APMC,Brinjal,Brinjal,FAQ,28/11/2026,1500,2000,2000
+Punjab,Jalandhar,Adampur APMC,Turnip,Turnip,FAQ,28/11/2026,1500,2000,2000
+Punjab,Jalandhar,Adampur APMC,French Beans(Frasbean),Other,FAQ,28/11/2026,1500,2000,2000
+Punjab,Gurdaspur,Dhariwal APMC,Onion,Onion,Grade A,28/11/2026,1100,1100,1100
+Punjab,Gurdaspur,Dhariwal APMC,Cauliflower,Cauliflower,Grade A,28/11/2026,3400,3400,3400
+Punjab,Gurdaspur,Dinanagar APMC,Field Pea,Field Pea,Medium,28/11/2026,2000,2500,2300
+Punjab,Jalandhar,Goraya APMC,Bottle gourd,Other,Local,28/11/2026,1500,1500,1500
+Punjab,Jalandhar,Goraya APMC,Carrot,Other,Local,28/11/2026,1800,1800,1800
+Punjab,Ludhiana,Doraha APMC,Raddish,Raddish,Local,28/11/2026,500,1000,800
+Punjab,Ludhiana,Doraha APMC,Bhindi(Ladies Finger),Other,Local,28/11/2026,2500,2500,2500
+Punjab,Gurdaspur,Kalanaur APMC,Raddish,Raddish,Grade A,28/11/2026,1700,1700,1700
+Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Apple,Apple,Grade A,28/11/2026,6000,12000,9000
+Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Capsicum,Capsicum,FAQ,28/11/2026,4000,6000,5000
+Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Cauliflower,Cauliflower,FAQ,28/11/2026,1000,2000,1500
+Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Field Pea,Field Pea,FAQ,28/11/2026,3000,4000,3500
+Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Potato,Potato,FAQ,28/11/2026,1000,2000,1500
+Punjab,Tarntaran,Patti APMC,Potato,Potato,Local,28/11/2026,0.01,0.01,0.01
+Punjab,Tarntaran,Patti APMC,Spinach,Other,Local,28/11/2026,8.5,8.5,8.5
+Punjab,Tarntaran,Patti APMC,Capsicum,Other,Local,28/11/2026,120,120,120
+Punjab,Mohali,Lalru APMC,Cucumbar(Kheera),Other,Local,28/11/2026,3000,3000,3000
+Punjab,Mohali,Lalru APMC,Garlic,Average,Local,28/11/2026,9870,9870,9870
+Punjab,Mohali,Lalru APMC,Ginger(Green),Other,Local,28/11/2026,7800,7800,7800
+Punjab,Amritsar,Rayya APMC,Tomato,Other,FAQ,28/11/2026,660,660,660
+Punjab,Bhatinda,Bhagta Bhai Ka APMC,Tomato,Other,Medium,28/11/2026,2500,2500,2500
+Punjab,Gurdaspur,F.G.Churian APMC,Onion,Onion,Grade A,28/11/2026,4500,4500,4500
+Punjab,Gurdaspur,F.G.Churian APMC,Raddish,Raddish,Grade A,28/11/2026,700,700,700
+Punjab,Gurdaspur,Quadian APMC,Cauliflower,Other,Grade A,28/11/2026,2400,2600,2500
+Punjab,Gurdaspur,Quadian APMC,Carrot,Other,Grade A,28/11/2026,2800,3000,2900
+Punjab,Gurdaspur,Quadian APMC,Onion,Other,Grade A,28/11/2026,3800,4000,3900
+Punjab,Ludhiana,Khanna APMC,Capsicum,Capsicum,Grade A,28/11/2026,2000,2000,2000
+Punjab,Ludhiana,Khanna APMC,Cauliflower,Local,Grade A,28/11/2026,700,700,700
+Punjab,Ludhiana,Khanna APMC,Tomato,Tomato,Grade A,28/11/2026,2000,2000,2000
+Punjab,Patiala,Ghanaur APMC,Tomato,Other,FAQ,28/11/2026,1500,2500,2000
+Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,Papaya,Other,Medium,28/11/2026,4000,4000,4000
+Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,Pomegranate,Other,Medium,28/11/2026,9000,9000,9000
+Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,Tomato,Local,Medium,28/11/2026,2000,2000,2000
+Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,Onion,Onion,Medium,28/11/2026,5000,5000,5000
+Punjab,Sangrur,Lehra Gaga APMC,Apple,Other,Grade A,28/11/2026,12000,12000,12000
+Punjab,Sangrur,Lehra Gaga APMC,Pomegranate,Other,Grade A,28/11/2026,18000,18000,18000
+Punjab,Sangrur,Lehra Gaga APMC,Lemon,Other,Grade A,28/11/2026,6500,6500,6500
+Punjab,Gurdaspur,Gurdaspur APMC,Lemon,Other,Grade A,28/11/2026,3500,3500,3500
+Punjab,Gurdaspur,Gurdaspur APMC,French Beans(Frasbean),Other,Grade A,28/11/2026,3000,3000,3000
+Punjab,Ferozpur,Zira APMC,Cauliflower,Other,Local,28/11/2026,600,600,600
+Punjab,Ferozpur,Zira APMC,Ginger(Green),Other,Local,28/11/2026,8500,8500,8500
+Punjab,Sangrur,Bhawanigarh APMC,Garlic,Other,Grade Range-2,28/11/2026,10000,10000,10000
+Punjab,Sangrur,Bhawanigarh APMC,Garlic,Other,Grade Range-1,28/11/2026,10000,10000,10000
+Punjab,Sangrur,Bhawanigarh APMC,Spinach,Other,Local,28/11/2026,2000,2000,2000
+Punjab,Sangrur,Bhawanigarh APMC,Guava,Other,Medium,28/11/2026,3000,3500,3250
+Punjab,Jalandhar,Mehatpur APMC,Brinjal,Brinjal,Local,28/11/2026,1000,1200,1100
+Punjab,Jalandhar,Mehatpur APMC,Methi(Leaves),Methi,Local,28/11/2026,1800,2000,1900
+Punjab,Fatehgarh,Sirhind APMC,Cabbage,Other,FAQ,28/11/2026,1500,2000,1700
+Punjab,Fatehgarh,Sirhind APMC,Lemon,Other,FAQ,28/11/2026,11000,11000,11000
+Punjab,Fatehgarh,Sirhind APMC,Garlic,Other,FAQ,28/11/2026,11100,16000,13000
+Punjab,Fatehgarh,Sirhind APMC,Cauliflower,Other,FAQ,28/11/2026,800,1500,1100
+Punjab,Fatehgarh,Sirhind APMC,Beetroot,Other,Medium,28/11/2026,3000,4000,3500
+Punjab,Fatehgarh,Sirhind APMC,Pomegranate,Other,Medium,28/11/2026,6500,7500,7000
+Punjab,Jalandhar,Adampur APMC,Peas Wet,Peas Wet,FAQ,28/11/2026,2000,2500,2500
+Punjab,Jalandhar,Adampur APMC,Elephant Yam(Suran)/Amorphophallus,Amorphophallus,FAQ,28/11/2026,3800,4000,4000
+Punjab,Jalandhar,Adampur APMC,Cauliflower,Cauliflower,FAQ,28/11/2026,1200,1500,1500
+Punjab,Gurdaspur,Dinanagar APMC,Banana,Medium,Medium,28/11/2026,4000,4500,4300
+Punjab,Gurdaspur,Dinanagar APMC,Turnip,Other,Medium,28/11/2026,1000,1200,1100
+Punjab,Gurdaspur,Dinanagar APMC,Spinach,Spinach,Medium,28/11/2026,1400,1600,1500
+Punjab,Gurdaspur,Dinanagar APMC,Potato,Potato,Medium,28/11/2026,1000,1200,1100
+Punjab,Gurdaspur,Dinanagar APMC,Carrot,Other,Medium,28/11/2026,2000,2500,2300
+Punjab,Ludhiana,Doraha APMC,Tomato,Deshi,Local,28/11/2026,1100,2200,1800
+Punjab,Ludhiana,Doraha APMC,Capsicum,Capsicum,Local,28/11/2026,2000,3000,2500
+Punjab,Ludhiana,Doraha APMC,Squash(Chappal Kadoo),Other,Local,28/11/2026,1000,1400,1200
+Punjab,Ludhiana,Doraha APMC,Cucumbar(Kheera),Cucumbar,Local,28/11/2026,2500,3000,2800
+Punjab,Ludhiana,Doraha APMC,Carrot,Carrot,Local,28/11/2026,1800,2500,2250
+Punjab,Jalandhar,Bhogpur APMC,Cauliflower,Cauliflower,Local,28/11/2026,1000,1000,1000
+Punjab,Jalandhar,Bhogpur APMC,Potato,Local,Local,28/11/2026,500,500,500
+Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Banana,Banana - Ripe,Grade A,28/11/2026,2500,3500,3000
+Punjab,Tarntaran,Patti APMC,Leafy Vegetable,Other,Local,28/11/2026,120,120,120
+Punjab,Tarntaran,Patti APMC,Apple,Other,Grade B,28/11/2026,75.9,75.9,75.9
+Punjab,Tarntaran,Patti APMC,Cabbage,Other,Local,28/11/2026,16.9,16.9,16.9
+Punjab,Tarntaran,Patti APMC,Cauliflower,Other,Local,28/11/2026,2.6,2.6,2.6
+Punjab,Tarntaran,Patti APMC,Garlic,Other,Local,28/11/2026,1.01,1.01,1.01
+Punjab,Mohali,Lalru APMC,Carrot,Other,Local,28/11/2026,4200,4200,4200
+Punjab,Mohali,Lalru APMC,Onion,Other,Local,28/11/2026,4200,4200,4200
+Punjab,Mohali,Lalru APMC,Tomato,Deshi,Local,28/11/2026,2500,2500,2500
+Punjab,Mohali,Lalru APMC,Sweet Potato,Hosur Green,Local,28/11/2026,3000,3000,3000
+Punjab,Amritsar,Rayya APMC,Cucumbar(Kheera),Cucumbar,FAQ,28/11/2026,760,760,760
+Punjab,Amritsar,Rayya APMC,Green Chilli,Green Chilly,FAQ,28/11/2026,1000,1000,1000
+Punjab,Amritsar,Rayya APMC,Peas Wet,Other,FAQ,28/11/2026,3050,3050,3050
+Punjab,Gurdaspur,F.G.Churian APMC,Potato,Potato,Grade A,28/11/2026,1000,1000,1000
+Punjab,Gurdaspur,F.G.Churian APMC,Cauliflower,Cauliflower,Grade A,28/11/2026,1200,1200,1200
+Punjab,Gurdaspur,F.G.Churian APMC,Green Chilli,Green Chilly,Grade A,28/11/2026,3500,3500,3500
+Punjab,Gurdaspur,Quadian APMC,Capsicum,Other,Grade A,28/11/2026,5600,5800,5700
+Punjab,Gurdaspur,Quadian APMC,Brinjal,Other,Grade A,28/11/2026,900,1100,1000
+Punjab,Ludhiana,Khanna APMC,Apple,Apple,Grade A,28/11/2026,5000,5000,5000
+Punjab,Ludhiana,Khanna APMC,Ginger(Green),Green Ginger,Grade A,28/11/2026,5000,5000,5000
+Punjab,Ludhiana,Khanna APMC,Brinjal,Round,Grade A,28/11/2026,900,900,900
+Punjab,Ludhiana,Khanna APMC,Pomegranate,Other,Grade A,28/11/2026,5000,5000,5000
+Punjab,Ludhiana,Khanna APMC,Garlic,Other,Grade Range-1,28/11/2026,8000,8000,8000
+Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,Ginger(Green),Green Ginger,Medium,28/11/2026,6000,6000,6000
+Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,Lemon,Lemon,Medium,28/11/2026,5000,5000,5000
+Punjab,Sangrur,Lehra Gaga APMC,Ginger(Green),Other,Grade A,28/11/2026,7000,7000,7000
+Punjab,Sangrur,Lehra Gaga APMC,Cucumbar(Kheera),Other,Grade A,28/11/2026,1800,1800,1800
+Punjab,Sangrur,Lehra Gaga APMC,Raddish,Other,Grade A,28/11/2026,1200,1200,1200
+Punjab,Gurdaspur,Gurdaspur APMC,Pea Pod/Pea Cod/हरी मटर,Other,Grade A,28/11/2026,1500,1500,1500
+Punjab,Gurdaspur,Gurdaspur APMC,Raddish,Other,Grade A,28/11/2026,1100,1100,1100
+Punjab,Gurdaspur,Gurdaspur APMC,Spinach,Spinach,Grade A,28/11/2026,1300,1300,1300
+Punjab,Gurdaspur,Gurdaspur APMC,Cucumbar(Kheera),Other,Grade A,28/11/2026,2000,2000,2000
+Punjab,Gurdaspur,Gurdaspur APMC,Garlic,Other,Grade Range-1,28/11/2026,7000,7000,7000
+Punjab,Gurdaspur,Gurdaspur APMC,Pomegranate,Other,Grade A,28/11/2026,8800,8800,8800
+Punjab,Gurdaspur,Gurdaspur APMC,Banana - Green,Other,Grade A,28/11/2026,2500,2500,2500
+Punjab,Gurdaspur,Gurdaspur APMC,Bhindi(Ladies Finger),Other,Grade A,28/11/2026,2000,2000,2000
+Punjab,Ferozpur,Zira APMC,Raddish,Other,Local,28/11/2026,500,500,500
+Punjab,Ferozpur,Zira APMC,Potato,Other,Local,28/11/2026,800,800,800
+Punjab,Ferozpur,Zira APMC,Onion,Other,Local,28/11/2026,4500,4500,4500
+Punjab,Sangrur,Bhawanigarh APMC,Capsicum,Other,Local,28/11/2026,4000,4500,4250
+Punjab,Sangrur,Bhawanigarh APMC,Cauliflower,Other,Medium,28/11/2026,2000,2400,2200
+Punjab,Sangrur,Bhawanigarh APMC,Cucumbar(Kheera),Other,Medium,28/11/2026,2000,2200,2100
+Punjab,Sangrur,Bhawanigarh APMC,Coriander(Leaves),Coriander,Medium,28/11/2026,4000,4500,4250
+Punjab,Sangrur,Bhawanigarh APMC,Kinnow,Other,Local,28/11/2026,3000,3500,3250
+Punjab,Sangrur,Bhawanigarh APMC,Papaya,Other,Local,28/11/2026,3000,3500,3250
+Punjab,Fazilka,Jalalabad APMC,Paddy(Common),Basmati,Local,28/11/2026,4600,5225,4850
+Punjab,Jalandhar,Mehatpur APMC,Carrot,Other,Local,28/11/2026,1300,1500,1400
+Punjab,Jalandhar,Mehatpur APMC,Raddish,Raddish,Local,28/11/2026,800,1000,900
+Punjab,Fatehgarh,Sirhind APMC,Tomato,Other,FAQ,28/11/2026,2200,3200,2600
+Punjab,Fatehgarh,Sirhind APMC,Carrot,Other,FAQ,28/11/2026,1500,2300,2000
+Punjab,Fatehgarh,Sirhind APMC,Cucumbar(Kheera),Other,FAQ,28/11/2026,2500,3500,3000
+Punjab,Fatehgarh,Sirhind APMC,Mousambi(Sweet Lime),Other,Medium,28/11/2026,2500,4000,3000
+Punjab,Fatehgarh,Sirhind APMC,Bhindi(Ladies Finger),Other,Local,28/11/2026,2000,2000,2000
+Punjab,Jalandhar,Adampur APMC,Spinach,Spinach,FAQ,28/11/2026,1000,1800,1800
+Punjab,Jalandhar,Adampur APMC,Cabbage,Cabbage,FAQ,28/11/2026,800,1000,1000
+Punjab,Jalandhar,Adampur APMC,Capsicum,Capsicum,FAQ,28/11/2026,2800,3000,3000
+Punjab,Jalandhar,Adampur APMC,Raddish,Raddish,FAQ,28/11/2026,800,1000,1000
+Punjab,Jalandhar,Adampur APMC,Carrot,Carrot,FAQ,28/11/2026,2200,2500,2500
+Punjab,Jalandhar,Adampur APMC,Ginger(Green),Green Ginger,FAQ,28/11/2026,5500,6000,6000
+Punjab,Gurdaspur,Dhariwal APMC,Potato,Potato,Grade A,28/11/2026,300,300,300
+Punjab,Jalandhar,Goraya APMC,Bitter gourd,Other,Local,28/11/2026,3000,3000,3000
+Punjab,Jalandhar,Goraya APMC,Cabbage,Other,Local,28/11/2026,800,800,800
+Punjab,Jalandhar,Goraya APMC,Cauliflower,Other,Local,28/11/2026,1200,1200,1200
+Punjab,Jalandhar,Goraya APMC,Onion,Other,Local,28/11/2026,4200,4200,4200
+Punjab,Ludhiana,Doraha APMC,Spinach,Spinach,Local,28/11/2026,1000,1500,1300
+Punjab,Ludhiana,Doraha APMC,Potato,Desi,Local,28/11/2026,500,1000,800
+Punjab,Ludhiana,Doraha APMC,Peas Wet,Other,Local,28/11/2026,2000,2500,2300
+Punjab,Ludhiana,Doraha APMC,Garlic,Average,Local,28/11/2026,1000,15000,13000
+Punjab,Jalandhar,Bhogpur APMC,Carrot,Carrot,Local,28/11/2026,2200,2200,2200
+Punjab,Gurdaspur,Kalanaur APMC,Brinjal,Other,Grade A,28/11/2026,1200,1200,1200
+Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Carrot,Carrot,FAQ,28/11/2026,2000,3000,2500
+Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Spinach,Spinach,FAQ,28/11/2026,2500,3500,3000
+Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Tomato,Tomato,FAQ,28/11/2026,2000,3000,2500
+Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Turnip,Turnip,FAQ,28/11/2026,2000,3000,2500
+Punjab,Tarntaran,Patti APMC,Ginger(Green),Other,Local,28/11/2026,1200,1200,1200
+Punjab,Tarntaran,Patti APMC,Green Chilli,Other,Local,28/11/2026,0.01,0.01,0.01
+Punjab,Tarntaran,Patti APMC,Tomato,Other,Local,28/11/2026,0.01,0.01,0.01
+Punjab,Tarntaran,Patti APMC,Carrot,Other,Local,28/11/2026,2.3,2.3,2.3
+Punjab,Mohali,Lalru APMC,Cauliflower,Other,Local,28/11/2026,1100,1100,1100
+Punjab,Mohali,Lalru APMC,Green Chilli,Other,Local,28/11/2026,2200,2200,2200
+Punjab,Mohali,Lalru APMC,Peas Wet,Other,Local,28/11/2026,6700,6700,6700
+Punjab,Mohali,Lalru APMC,Raddish,Other,Local,28/11/2026,2100,2100,2100
+Punjab,Amritsar,Rayya APMC,Cauliflower,Local,FAQ,28/11/2026,3090,3090,3090
+Punjab,Amritsar,Rayya APMC,Onion,Red,FAQ,28/11/2026,4030,4030,4030
+Punjab,Amritsar,Rayya APMC,Potato,Potato,FAQ,28/11/2026,700,700,700
