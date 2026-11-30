@@ -1,6 +1,7 @@
 # AgriConnect
 
 React frontend + Flask API + SQLite. Farmers post lots, buyers post demand, and every listing shows its price against real mandi rates.
+Deployed site  - https://agriconnect-backend-z727.onrender.com
 
 ## Features
 - Farmer lots and buyer demand, with a price bar against the mandi average
